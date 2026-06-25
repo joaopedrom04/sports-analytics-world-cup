@@ -136,6 +136,10 @@ df_2026['expected_goals'] = rf.predict(X_2026)
 preview_2026 = df_2026[['Date', 'team', 'opponent', 'expected_goals']].dropna().sort_values(by='Date')
 preview_2026.to_csv('c:/Users/joao.marques/Downloads/archive/previsoes_2026_avancadas.csv', index=False)
 
+print("\n--- EXPECTATIVA DE GOLS (FASE DE GRUPOS 2026) ---")
+print("Previsões salvas em 'previsoes_2026_avancadas.csv'. Amostra abaixo:")
+print(preview_2026.head(20).to_string(index=False))
+
 importances = rf.feature_importances_
 fi_df = pd.DataFrame({'Feature': features, 'Importance': importances})
 fi_df = fi_df.sort_values(by='Importance', ascending=False)

@@ -94,10 +94,10 @@ Para atestar a validade prática do algoritmo em um cenário vivo de *Sports Ana
 
 | Data       | Equipe Analisada (Atacante) | Equipe Defensora | xG (Gols Esperados) | Interpretação do Algoritmo              |
 | :--------- | :--------------------------- | :--------------- | :------------------ | :-------------------------------------- |
-| 11/06/2026 | México                       | África do Sul    | 2,54 gols           | Extremo favoritismo do anfitrião        |
-| 12/06/2026 | Estados Unidos               | Paraguai         | 1,79 gols           | Vitória sólida provável                  |
-| 13/06/2026 | Brasil                       | Marrocos         | 1,32 gols           | Jogo altamente disputado                 |
-| 14/06/2026 | Alemanha                     | Curaçao          | 2,37 gols           | Discrepância de rankings (goleada)      |
+| 11/06/2026 | México                       | África do Sul    | 2,65 gols           | Extremo favoritismo do anfitrião        |
+| 12/06/2026 | Estados Unidos               | Paraguai         | 1,84 gols           | Vitória sólida provável                  |
+| 13/06/2026 | Brasil                       | Marrocos         | 1,33 gols           | Jogo altamente disputado                 |
+| 14/06/2026 | Alemanha                     | Curaçao          | 2,53 gols           | Discrepância de rankings (goleada)      |
 
 *(Nota: tabela com resultados arredondados extraída diretamente da execução do arquivo final `previsoes_2026_avancadas.csv`.)*
 
